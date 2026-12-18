@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+
+sudo pkill -9 TabletDriver Wacom_IOManager WacomTouchDriver WacomTabletDriver

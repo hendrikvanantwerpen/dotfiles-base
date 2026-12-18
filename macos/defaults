@@ -7,6 +7,24 @@ if [ -z ${DF_MOD_DIR+x} ] || [ ! -d "$DF_MOD_DIR" ]; then
     exit 1
 fi
 
+## Manual
+#
+# - Let functions keys be functions keys (media keys need Fn)
+# - Disable AirDrop Handoff
+# - Disable AirPlay reciever
+# - Limit Results from Apps in Spotlight to System Settings
+# - Disable storing in iCloud for all apps
+
+## UI (responsiveness problems in Tahoe)
+df_macos_set_default com.apple.universalaccess "reduceMotion"                              -bool "true"
+df_macos_set_default com.apple.universalaccess "reduceTransparancy"                        -bool "true"
+df_macos_set_default com.apple.Accessibility   "ReduceMotionEnabled"                       -bool "true"
+df_macos_set_default com.apple.Accessibility   "ReduceMotionAutoplayAnimatedImagesEnabled" -bool "true"
+#### Disable native autofill in apps (people report this as a problem)
+#### https://www.reddit.com/r/MacOS/comments/1no872w/psa_macos_26_bug_leads_to_performance_issues_in/
+#### Restore with: defaults delete -g NSAutoFillHeuristicControllerEnabled
+df_macos_set_default NSAutoFillHeuristicControllerEnabled -bool "false"
+
 ## Dock
 df_macos_set_default com.apple.dock "autohide"    -bool "true"
 df_macos_set_default com.apple.dock "orientation" -string "bottom"
