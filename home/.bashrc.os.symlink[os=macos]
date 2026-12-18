@@ -2,8 +2,6 @@
 
 export BASH_SILENCE_DEPRECATION_WARNING=1
 
-source_if_exists "$HOME/.ssh-agent-local" >/dev/null 2>&1
-
 # Add Homebrew to PATH on M1
 if [ "$(uname -m)" = "arm64" ]; then
     export PATH="/opt/homebrew/bin:$PATH"
@@ -57,7 +55,7 @@ elif [ ! -e "$brew_env" ] || [ "$(brew --cellar)" -nt "$brew_env" ]; then
   done
 
   # bin packages
-  for pkg in curl gnu-getopt node ruby rustup scala sphinx-doc texinfo; do
+  for pkg in curl gnu-getopt node postgres@17 ruby rustup scala sphinx-doc texinfo; do
     if pkg="$(brew_prefix "$pkg")"; then
       add_to_brew_env "PATH=\"$pkg/bin:\$PATH\""
     fi
