@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+if [[ "$1" != "0000000000000000000000000000000000000000" ]]; then
+    # only run on first checkout when a worktree is created
+    exit 0
+fi
+
+source .envrc
+
+setup-gopath --bypass-gomock --bypass-go-specs --bypass-semgrep

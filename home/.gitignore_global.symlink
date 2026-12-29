@@ -11,12 +11,16 @@
 AGENTS.md
 CLAUDE.md
 GEMINI.md
+.cursor/rules/*_hva.mdc
 
 # macOS
 .DS_Store
 
 # direnv
 .envrc
+
+# Golang
+*.pprof
 
 # Python
 *.pyc
@@ -26,3 +30,8 @@ GEMINI.md
 
 # Emacs
 auto/
+
+# Devcontains
+devcontainer.hva.json
+
+**/.claude/.cc-writes/

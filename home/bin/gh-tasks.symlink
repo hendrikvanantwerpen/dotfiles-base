@@ -164,25 +164,30 @@ def main():
     reviewed_prs = search_reviewed_by(repo, login)
 
     # Categorize review PRs
+    assigned_keys = {(repo_name(p), p["number"]) for p in assigned_prs}
     review_requested_keys = {(repo_name(p), p["number"]) for p in review_requested}
 
     new_prs = []
     again_prs = []
     changed_prs = []
 
-    # Check review-requested PRs: New vs Again
+    # Check review-requested PRs: New vs Again (skip if assigned to me)
     for pr in review_requested:
         rn = repo_name(pr)
+        if (rn, pr["number"]) in assigned_keys:
+            continue
         has_review, _ = get_review_info(rn, pr["number"], login)
         if has_review:
             again_prs.append(pr)
         else:
             new_prs.append(pr)
 
-    # Check reviewed PRs for Changed status
+    # Check reviewed PRs for Changed status (skip if assigned to me)
     for pr in reviewed_prs:
         rn = repo_name(pr)
         key = (rn, pr["number"])
+        if key in assigned_keys:
+            continue
         if key in review_requested_keys:
             continue  # Already categorized above
         _, changed = get_review_info(rn, pr["number"], login)
