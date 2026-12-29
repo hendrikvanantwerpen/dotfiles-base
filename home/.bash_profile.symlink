@@ -6,3 +6,7 @@
 # significantly.
 
 . "$HOME/.bashrc"
+
+# ===== BEGIN ENDOR PACKAGE FIREWALL (managed — do not edit) =====
+[ -f "$HOME/.config/endor/env.sh" ] && source "$HOME/.config/endor/env.sh"
+# ===== END ENDOR PACKAGE FIREWALL =====

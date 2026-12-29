@@ -139,6 +139,16 @@ export CGO_LDFLAGS="-Wl,-no_warn_duplicate_libraries"
 # Docker
 export PATH="$HOME/.docker/bin:$PATH"
 
+# Java
+# Inside Claude Code's sandbox java_home does not work properly.
+# This causes problems with running Bazel. By setting JAVA_HOME,
+# Bazel doesn't have to run java_home anymore and sandbox and my
+# own shell will agree.
+export JAVA_HOME="$(/usr/libexec/java_home)"
+
+# ---- Interactive shells only below this line ----
+[[ $- == *i* ]] || return 0
+
 alias bsdbash="env -i /bin/bash --noprofile --norc"
 alias adrenaline="caffeinate -disu"
 alias insomnia="caffeinate -ism"
