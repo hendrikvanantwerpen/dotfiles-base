@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+
+set -eu
+
+exec xattr -d com.apple.quarantine "$@"

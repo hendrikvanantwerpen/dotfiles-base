@@ -75,7 +75,7 @@
 	<true/>
 	<key>GlobalKeyMap</key>
 	<dict>
-		<key>0x20-0x100000-0x31</key>
+		<key>0x20-0x100000-0x31-0x1</key>
 		<dict>
 			<key>Action</key>
 			<integer>22</integer>
@@ -86,7 +86,7 @@
 			<key>Version</key>
 			<integer>1</integer>
 		</dict>
-		<key>0x20-0x40000-0x31</key>
+		<key>0x20-0x40000-0x31-0x1</key>
 		<dict>
 			<key>Action</key>
 			<integer>24</integer>
@@ -97,7 +97,7 @@
 			<key>Version</key>
 			<integer>1</integer>
 		</dict>
-		<key>0x2c-0x100000-0x2b</key>
+		<key>0x2c-0x100000-0x2b-0x1</key>
 		<dict>
 			<key>Action</key>
 			<integer>22</integer>
@@ -108,7 +108,7 @@
 			<key>Version</key>
 			<integer>1</integer>
 		</dict>
-		<key>0x2c-0x40000-0x2b</key>
+		<key>0x2c-0x40000-0x2b-0x1</key>
 		<dict>
 			<key>Action</key>
 			<integer>24</integer>
@@ -191,7 +191,7 @@
 			<key>Text</key>
 			<string></string>
 		</dict>
-		<key>0xd-0x20000-0x24</key>
+		<key>0xd-0x20000-0x24-0x1</key>
 		<dict>
 			<key>Action</key>
 			<integer>12</integer>
@@ -204,7 +204,7 @@
 			<key>Version</key>
 			<integer>1</integer>
 		</dict>
-		<key>0xf700-0x240000-0x0</key>
+		<key>0xf700-0x240000</key>
 		<dict>
 			<key>Action</key>
 			<integer>22</integer>
@@ -213,7 +213,7 @@
 			<key>Text</key>
 			<string></string>
 		</dict>
-		<key>0xf700-0x300000-0x0</key>
+		<key>0xf700-0x300000</key>
 		<dict>
 			<key>Action</key>
 			<integer>24</integer>
@@ -222,7 +222,7 @@
 			<key>Text</key>
 			<string></string>
 		</dict>
-		<key>0xf701-0x240000-0x0</key>
+		<key>0xf701-0x240000</key>
 		<dict>
 			<key>Action</key>
 			<integer>22</integer>
@@ -231,7 +231,7 @@
 			<key>Text</key>
 			<string></string>
 		</dict>
-		<key>0xf701-0x300000-0x0</key>
+		<key>0xf701-0x300000</key>
 		<dict>
 			<key>Action</key>
 			<integer>24</integer>
@@ -240,7 +240,7 @@
 			<key>Text</key>
 			<string></string>
 		</dict>
-		<key>0xf702-0x240000-0x0</key>
+		<key>0xf702-0x240000</key>
 		<dict>
 			<key>Action</key>
 			<integer>22</integer>
@@ -249,7 +249,7 @@
 			<key>Text</key>
 			<string></string>
 		</dict>
-		<key>0xf702-0x300000-0x0</key>
+		<key>0xf702-0x300000</key>
 		<dict>
 			<key>Action</key>
 			<integer>24</integer>
@@ -258,7 +258,7 @@
 			<key>Text</key>
 			<string></string>
 		</dict>
-		<key>0xf703-0x240000-0x0</key>
+		<key>0xf703-0x240000</key>
 		<dict>
 			<key>Action</key>
 			<integer>22</integer>
@@ -267,7 +267,7 @@
 			<key>Text</key>
 			<string></string>
 		</dict>
-		<key>0xf703-0x300000-0x0</key>
+		<key>0xf703-0x300000</key>
 		<dict>
 			<key>Action</key>
 			<integer>24</integer>
@@ -276,7 +276,7 @@
 			<key>Text</key>
 			<string></string>
 		</dict>
-		<key>0xf72c-0x40000-0x0</key>
+		<key>0xf72c-0x40000</key>
 		<dict>
 			<key>Action</key>
 			<integer>2</integer>
@@ -285,7 +285,7 @@
 			<key>Text</key>
 			<string></string>
 		</dict>
-		<key>0xf72c-0x60000-0x0</key>
+		<key>0xf72c-0x60000</key>
 		<dict>
 			<key>Action</key>
 			<integer>9</integer>
@@ -294,7 +294,7 @@
 			<key>Text</key>
 			<string></string>
 		</dict>
-		<key>0xf72d-0x40000-0x0</key>
+		<key>0xf72d-0x40000</key>
 		<dict>
 			<key>Action</key>
 			<integer>0</integer>
@@ -303,7 +303,7 @@
 			<key>Text</key>
 			<string></string>
 		</dict>
-		<key>0xf72d-0x60000-0x0</key>
+		<key>0xf72d-0x60000</key>
 		<dict>
 			<key>Action</key>
 			<integer>8</integer>
@@ -701,6 +701,8 @@
 	<false/>
 	<key>SoundForEsc</key>
 	<false/>
+	<key>TabViewType</key>
+	<integer>0</integer>
 	<key>UseBorder</key>
 	<false/>
 	<key>UseRecommendedAIModel</key>

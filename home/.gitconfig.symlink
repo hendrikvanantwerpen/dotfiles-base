@@ -45,5 +45,3 @@
 [credential]
 	helper = 
 	helper = /usr/local/share/gcm-core/git-credential-manager
-[credential "http://127.0.0.1:53654"]
-	provider = generic
